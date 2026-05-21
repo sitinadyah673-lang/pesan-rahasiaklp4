@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CipherVault - Pesan Rahasia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>CipherVault 🔐</h1>
+            <p>Ketik pesanmu dan samarkan seketika.</p>
+        </header>
+
+        <div class="input-group">
+            <label for="inputPesan">Pesan Asli</label>
+            <textarea id="inputPesan" placeholder="Tulis rahasiamu di sini..."></textarea>
+        </div>
+
+        <div class="input-group">
+            <label for="kataKunci">Kunci Akses</label>
+            <input type="password" id="kataKunci" placeholder="Masukkan kata kunci...">
+        </div>
+
+        <div class="output-section">
+            <span id="notif" class="badge">Mode Penyamaran Aktif</span>
+            <div id="output" class="output-box">✨ Menunggu pesan...</div>
+        </div>
+
+        <footer>
+            <small>Dibuat dengan ❤️ untuk Privasi</small>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
